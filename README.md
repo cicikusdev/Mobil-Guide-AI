@@ -128,6 +128,7 @@ mobile-camera/
 
 ## 🔗 Useful Links
 
+* [EAS Build](https://expo.dev/accounts/cicikusdev/projects/mobil-rehber/builds/9a457458-1666-4457-ad48-36c22f52ce1c)
 * [React Native Docs](https://reactnative.dev/)
 * [FastAPI Docs](https://fastapi.tiangolo.com/)
 * [YOLOv5](https://github.com/ultralytics/yolov5)
